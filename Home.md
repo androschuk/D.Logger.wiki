@@ -1,4 +1,4 @@
-Welcome to the D.Logger documentation# 
+Welcome to the D.Logger documentation
 
 ## Starting Guide
 * Installing D.Logger
