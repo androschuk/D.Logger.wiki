@@ -4,6 +4,8 @@ Parameters are stored in the `.\Logger.Config.ini`
 ### Supported parameters
 * `MaxFileSize` - Maximum file size. (By Default = 0 -  Ultimate file size)
 * `FilesCount` - Maximum number of files. (By Default = 1 - Write all data into one file)
+* `DateTimeFormat` - Date time format in log file (By Default = `YYYY.MM.DD HH:NN:SS:ZZZ`)
+* `LogFilePath` - Log file location. (By Default = Executable file folder with the name <App name>.log)
 
 ### How to use
 ```ini
